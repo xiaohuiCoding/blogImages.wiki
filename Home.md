@@ -9,6 +9,6 @@
 <div align="left">
 	<img 
 	src="https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/BlogPicSetting.png" 
-	width = "200" 
-	height = "200"/>
+	width = "724" 
+	height = "280"/>
 </div>
