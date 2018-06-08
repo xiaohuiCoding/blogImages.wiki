@@ -8,7 +8,7 @@
 
 <div align="left">
 	<img 
-	src="https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/.png" 
+	src="https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/BlogPicSetting.png" 
 	width = "200" 
 	height = "200"/>
 </div>
