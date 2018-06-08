@@ -6,10 +6,10 @@
 
 2.博客中设置图片常用的几种方法：
 
-	a.加载本地的图片
+	a.加载本地图片
 	![商品分类](/images/图片名.png)
 
-	b.加载远程的图片
+	b.加载远程图片
 	![商品分类](https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/图片名.png)
 
 	c.利用HTML标签来加载图片并控制图片的显示样式
