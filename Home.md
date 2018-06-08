@@ -14,9 +14,9 @@
 
 	c.利用HTML标签来加载图片并控制图片的显示样式
 	<div align="center">
-     <img 
-	   src="https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/图片名.png" 
-	   width = "100" 
-	   height = "100"
+      <img 
+	    src="https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/图片名.png" 
+	    width = "100" 
+	    height = "100"
 	  />
 	</div>
