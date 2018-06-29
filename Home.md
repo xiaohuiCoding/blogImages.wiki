@@ -1,10 +1,14 @@
-此仓库用来存放博客中用到的图片资源，图片名建议一律使用英文来命名。
+此仓库用来存放博客中用到的资源，资源名建议使用英文来命名，资源可以是图片，音频，视频。
 
-1.远程图片的URL格式如下：
+1.资源的远程URL格式如下：
 
 	https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/xxx/图片名.png
 	
-	注：xxx可有可无，可以是自定义的文件夹名。
+	https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/xxx/音频名.mp3
+	
+	https://raw.githubusercontent.com/wiki/xiaohuiCoding/blogImages/xxx/视频名.mp4
+	
+	注：xxx是自定义的文件夹名，可有可无，加上只是为了分门别类。
 
 2.博客中设置图片常用的几种方法：
 
